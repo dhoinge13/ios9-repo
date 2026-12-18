@@ -1,0 +1,7 @@
+Origin: dhoinge13-repo
+Label: dhoinge13-repo
+Suite: stable
+Version: 1.0
+Architectures: iphoneos-arm
+Components: main
+Description: Custom repo for iOS 9 Cydia
