@@ -1,1 +1,8 @@
-
+Package: com.dhoinge13.test
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: dhoinge13
+Section: Tweaks
+Filename: debs/test.deb
+Size: 4
+Description: Test package for repo check
